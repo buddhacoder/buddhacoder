@@ -1,6 +1,14 @@
-# Dr. Reynold Duclas Jr — The AI Doc
+# Hi, I'm Dr. Reynold Duclas Jr — The AI Doc
 
-Attending anesthesiologist (MD) with an MS in Computer Science. I build practical AI workflows and software for medicine, and teach clinicians how to move past fragile demos into reliable systems.
+I'm an attending anesthesiologist (MD) with an MS in Computer Science. I build practical AI workflows and software for medicine, and teach clinicians how to move past fragile demos into reliable systems.
+
+I'm interested in:
+- AI in medicine
+
+- Practical tools for clinicians
+
+- Building reliable systems
+## Connect
 
 - **YouTube:** [@TheAIDocMD](https://www.youtube.com/@TheAIDocMD)
 - **Community:** [The AI Medical Society](https://www.skool.com/the-ai-medical-society-4193)
