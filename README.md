@@ -1,0 +1,15 @@
+# Dr. Reynold Duclas Jr — The AI Doc
+
+Attending anesthesiologist (MD) with an MS in Computer Science. I build practical AI workflows and software for medicine, and teach clinicians how to move past fragile demos into reliable systems.
+
+- **YouTube:** [@TheAIDocMD](https://www.youtube.com/@TheAIDocMD)
+- **Community:** [The AI Medical Society](https://www.skool.com/the-ai-medical-society-4193)
+- **Site:** [theaidoc.ai](https://theaidoc.ai)
+
+### Featured Public Work
+- **[vibe-coder-survival-guide](https://github.com/buddhacoder/vibe-coder-survival-guide)** — Practical guardrails for building AI-assisted software that holds up in production.
+- **[Murmur](https://github.com/buddhacoder/Murmur)** — Clinical dictation tool built for real physician workflows.
+- **[yhdn-app](https://github.com/buddhacoder/yhdn-app)** — React/TypeScript web platform.
+- **[Weightlock](https://github.com/buddhacoder/Weightlock)** — Structured app with full test coverage.
+- **[baby-steps-piano](https://github.com/buddhacoder/baby-steps-piano)** — Interactive piano learning web app.
+- **[pacureviews](https://github.com/buddhacoder/pacureviews)** — Healthcare review web app.
