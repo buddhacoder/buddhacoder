@@ -21,3 +21,13 @@ I'm interested in:
 - **[Weightlock](https://github.com/buddhacoder/Weightlock)** — Structured app with full test coverage.
 - **[baby-steps-piano](https://github.com/buddhacoder/baby-steps-piano)** — Interactive piano learning web app.
 - **[pacureviews](https://github.com/buddhacoder/pacureviews)** — Healthcare review web app.
+
+## More Projects and Experiments
+
+- [GameTimez](https://github.com/buddhacoder/gametimez) — sports calendars
+- [Sheet Music Player](https://github.com/buddhacoder/sheet-music-player) — notation and scale explorer
+- [Call Catcher](https://github.com/buddhacoder/call-catcher)
+- [TEE Mastery](https://github.com/buddhacoder/tee-mastery) — concept prototype
+- [Medical Bill Check](https://github.com/buddhacoder/medical-bill-check) — educational review experiment
+- [MedTranslate](https://github.com/the-ai-doc/med-translate) — translation project
+- [Healthcare Money Atlas](https://github.com/buddhacoder/healthcare-money-atlas) — source excerpts, not a runnable app
